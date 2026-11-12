@@ -136,8 +136,9 @@ has been constructed.
 
 ## Debugging
 
-`metanet` prints some statistics on exit and if a game is not starting up as
-expected, it can be worth checking to see if any of these appear:
+If a game is not starting up as expected, try giving `-stats` on the command
+line, which will print some statistics on exit. If any of the following have
+non-zero values, it may point to an underlying cause:
 
 * `wrong_magic`: Check that all machines in the network are using `metanet`.
 * `too_many_hops`: Only up to four hops are supported in a meta-network.

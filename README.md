@@ -55,8 +55,8 @@ a network game without any real connection. Replicates the `-solo-net`
 parameter found in many Doom source ports.
 * **[analogjs](man/analogjs.md)** - PC joystick driver with analog control that
 is more precise than Doom's built in joystick support.
-* **replay** - demo replay tool that uses the external control API, so that
-demos can be "continued" by recording a new demo from an old one.
+* **[replay](man/replay.md)** - demo replay tool that uses the external control
+API, so that demos can be "continued" by recording a new demo from an old one.
 * **[statdump](man/statdump.md)** - external statistics driver that can write a
 text summary.
 * **[vcommit](man/vcommit.md)** - adapter that converts a Doom network driver
